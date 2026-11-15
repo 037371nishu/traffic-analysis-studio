@@ -1,0 +1,11 @@
+PySide6
+opencv-python
+ultralytics
+torch
+numpy
+pandas
+matplotlib
+scikit-learn
+openpyxl
+imageio-ffmpeg
+lap
